@@ -1,1 +1,1 @@
-web: gunicorn malware_project.wsgi
+web: gunicorn yango.malware_project.wsgi
