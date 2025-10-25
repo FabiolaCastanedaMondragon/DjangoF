@@ -17,3 +17,6 @@ __pycache__/
 .conda/
 .condarc
 anaconda3/
+
+# En tu .gitignore (que está en la carpeta yango) añade:
+malware_project/analysis/TotalFeatures-ISCXFlowMeter.csv
